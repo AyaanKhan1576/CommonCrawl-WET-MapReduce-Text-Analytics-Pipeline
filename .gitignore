@@ -1,0 +1,9 @@
+/logs/
+/output/
+/scripts/logs/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+*.log
